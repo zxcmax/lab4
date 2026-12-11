@@ -1,0 +1,24 @@
+# Виртуальные окружения Python
+venv/
+.venv/
+/.labenv/
+
+# Кэш Python и результаты тестирования
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Сборки и результаты тестирования .NET
+[Bb]in/
+[Oo]bj/
+TestResults/
+*.trx
+
+# Локальные настройки IDE и временные файлы Office
+.idea/
+.vs/
+*.user
+~$*
